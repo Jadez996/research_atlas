@@ -2,8 +2,6 @@ name: Update Research Atlas
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 5 * * 1"
 
 permissions:
   contents: write
