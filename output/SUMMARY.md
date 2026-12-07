@@ -1,6 +1,6 @@
 # Research Atlas: confined-water
 
-Updated: 2026-12-07T11:15:43.540181+00:00
+Updated: 2026-12-07T11:36:26.803076+00:00
 Unique works analysed: 3627
 Queries: confined water, nanofluidics water, water in two-dimensional channels, interfacial water, water in nanoslit
 
@@ -30,14 +30,14 @@ Queries: confined water, nanofluidics water, water in two-dimensional channels, 
 ## Rising researchers (signal, not a career-stage judgement)
 
 - **Li Cao** — recent works 5; rising score 29.7062; Tianjin University
-- **Hong Wu** — recent works 4; rising score 23.4959; Tianjin University
 - **Zhongyi Jiang** — recent works 4; rising score 23.4959; Tianjin University
 - **Chunyang Fan** — recent works 4; rising score 23.4959; Tianjin University
+- **Hong Wu** — recent works 4; rising score 23.4959; Tianjin University
 - **Xiaoyao Wang** — recent works 4; rising score 23.4959; Tianjin University
 - **Xiwang Zhang** — recent works 4; rising score 22.3276; The University of Queensland
 - **Christoph Schran** — recent works 5; rising score 21.5284; University of Cambridge
-- **Lixin Sun** — recent works 3; rising score 21.2697; Harvard University
 - **Boris Kozinsky** — recent works 3; rising score 21.2697; Harvard University
+- **Lixin Sun** — recent works 3; rising score 21.2697; Harvard University
 - **Benbing Shi** — recent works 3; rising score 17.2763; Tianjin University
 - **Venkat Kapil** — recent works 4; rising score 17.0416; University of Cambridge
 - **Sunmiao Fang** — recent works 3; rising score 16.9608; State Key Laboratory of Mechanical Structure Mechanics and Control
@@ -45,8 +45,8 @@ Queries: confined water, nanofluidics water, water in two-dimensional channels, 
 - **Heather J. Kulik** — recent works 3; rising score 16.3893; Massachusetts Institute of Technology
 - **Alex Krasnok** — recent works 3; rising score 16.0984; Florida International University
 - **Guangshan Zhu** — recent works 3; rising score 15.6448; Northeast Normal University
-- **Yuhong Jin** — recent works 3; rising score 14.904; Beijing University of Technology
 - **Hao Wang** — recent works 3; rising score 14.904; Beijing University of Technology
+- **Yuhong Jin** — recent works 3; rising score 14.904; Beijing University of Technology
 - **Masahiko Shibahara** — recent works 4; rising score 14.6136; The University of Osaka
 - **Nathan Ronceray** — recent works 4; rising score 13.8485; École Polytechnique Fédérale de Lausanne
 
